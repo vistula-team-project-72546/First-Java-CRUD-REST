@@ -1,0 +1,94 @@
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::               (v3.5.16)
+
+2026-11-26T20:15:25.517+01:00  INFO 6 --- [first-java-crud-rest] [           main] pl.vistula.crud.Application              : Starting Application v1.0.0 using Java 21.0.13.1 with PID 6 (/workspace/scratch/b72243865382/First-Java-CRUD-REST/target/first-java-crud-rest-1.0.0.jar started by agent in /workspace/scratch/b72243865382/First-Java-CRUD-REST)
+2026-11-26T20:15:25.522+01:00  INFO 6 --- [first-java-crud-rest] [           main] pl.vistula.crud.Application              : No active profile set, falling back to 1 default profile: "default"
+2026-11-26T20:15:26.211+01:00  INFO 6 --- [first-java-crud-rest] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-11-26T20:15:26.251+01:00  INFO 6 --- [first-java-crud-rest] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 30 ms. Found 1 JPA repository interface.
+2026-11-26T20:15:26.668+01:00  INFO 6 --- [first-java-crud-rest] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8088 (http)
+2026-11-26T20:15:26.680+01:00  INFO 6 --- [first-java-crud-rest] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-11-26T20:15:26.681+01:00  INFO 6 --- [first-java-crud-rest] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.55]
+2026-11-26T20:15:26.705+01:00  INFO 6 --- [first-java-crud-rest] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-11-26T20:15:26.707+01:00  INFO 6 --- [first-java-crud-rest] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1116 ms
+2026-11-26T20:15:26.873+01:00  INFO 6 --- [first-java-crud-rest] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-11-26T20:15:26.952+01:00  INFO 6 --- [first-java-crud-rest] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.53.Final
+2026-11-26T20:15:26.987+01:00  INFO 6 --- [first-java-crud-rest] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-11-26T20:15:27.304+01:00  INFO 6 --- [first-java-crud-rest] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-11-26T20:15:27.336+01:00  INFO 6 --- [first-java-crud-rest] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-11-26T20:15:27.539+01:00  INFO 6 --- [first-java-crud-rest] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:file:/tmp/assignment-customers-runtime user=SA
+2026-11-26T20:15:27.541+01:00  INFO 6 --- [first-java-crud-rest] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-11-26T20:15:27.611+01:00  INFO 6 --- [first-java-crud-rest] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-11-26T20:15:28.259+01:00  INFO 6 --- [first-java-crud-rest] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-11-26T20:15:28.305+01:00  INFO 6 --- [first-java-crud-rest] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-11-26T20:15:28.635+01:00  INFO 6 --- [first-java-crud-rest] [           main] o.s.b.a.w.s.WelcomePageHandlerMapping    : Adding welcome page: class path resource [static/index.html]
+2026-11-26T20:15:28.933+01:00  INFO 6 --- [first-java-crud-rest] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8088 (http) with context path '/'
+2026-11-26T20:15:28.948+01:00  INFO 6 --- [first-java-crud-rest] [           main] pl.vistula.crud.Application              : Started Application in 4.098 seconds (process running for 4.74)
+2026-11-26T20:15:29.081+01:00  INFO 6 --- [first-java-crud-rest] [0.1-8088-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-11-26T20:15:29.082+01:00  INFO 6 --- [first-java-crud-rest] [0.1-8088-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-11-26T20:15:29.083+01:00  INFO 6 --- [first-java-crud-rest] [0.1-8088-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2026-11-26T20:15:29.649+01:00  INFO 6 --- [first-java-crud-rest] [ionShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2026-11-26T20:15:29.654+01:00  INFO 6 --- [first-java-crud-rest] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2026-11-26T20:15:29.659+01:00  INFO 6 --- [first-java-crud-rest] [ionShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-11-26T20:15:29.660+01:00  INFO 6 --- [first-java-crud-rest] [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-11-26T20:15:29.662+01:00  INFO 6 --- [first-java-crud-rest] [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::               (v3.5.16)
+
+2026-11-26T20:15:30.471+01:00  INFO 65 --- [first-java-crud-rest] [           main] pl.vistula.crud.Application              : Starting Application v1.0.0 using Java 21.0.13.1 with PID 65 (/workspace/scratch/b72243865382/First-Java-CRUD-REST/target/first-java-crud-rest-1.0.0.jar started by agent in /workspace/scratch/b72243865382/First-Java-CRUD-REST)
+2026-11-26T20:15:30.474+01:00  INFO 65 --- [first-java-crud-rest] [           main] pl.vistula.crud.Application              : No active profile set, falling back to 1 default profile: "default"
+2026-11-26T20:15:31.030+01:00  INFO 65 --- [first-java-crud-rest] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-11-26T20:15:31.076+01:00  INFO 65 --- [first-java-crud-rest] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 39 ms. Found 1 JPA repository interface.
+2026-11-26T20:15:31.497+01:00  INFO 65 --- [first-java-crud-rest] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8088 (http)
+2026-11-26T20:15:31.511+01:00  INFO 65 --- [first-java-crud-rest] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-11-26T20:15:31.511+01:00  INFO 65 --- [first-java-crud-rest] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.55]
+2026-11-26T20:15:31.532+01:00  INFO 65 --- [first-java-crud-rest] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-11-26T20:15:31.533+01:00  INFO 65 --- [first-java-crud-rest] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1015 ms
+2026-11-26T20:15:31.674+01:00  INFO 65 --- [first-java-crud-rest] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-11-26T20:15:31.722+01:00  INFO 65 --- [first-java-crud-rest] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.53.Final
+2026-11-26T20:15:31.748+01:00  INFO 65 --- [first-java-crud-rest] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-11-26T20:15:31.993+01:00  INFO 65 --- [first-java-crud-rest] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-11-26T20:15:32.020+01:00  INFO 65 --- [first-java-crud-rest] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-11-26T20:15:32.269+01:00  INFO 65 --- [first-java-crud-rest] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:file:/tmp/assignment-customers-runtime user=SA
+2026-11-26T20:15:32.271+01:00  INFO 65 --- [first-java-crud-rest] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-11-26T20:15:32.323+01:00  INFO 65 --- [first-java-crud-rest] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-11-26T20:15:32.957+01:00  INFO 65 --- [first-java-crud-rest] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-11-26T20:15:33.001+01:00  INFO 65 --- [first-java-crud-rest] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-11-26T20:15:33.288+01:00  INFO 65 --- [first-java-crud-rest] [           main] o.s.b.a.w.s.WelcomePageHandlerMapping    : Adding welcome page: class path resource [static/index.html]
+2026-11-26T20:15:33.581+01:00  INFO 65 --- [first-java-crud-rest] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8088 (http) with context path '/'
+2026-11-26T20:15:33.597+01:00  INFO 65 --- [first-java-crud-rest] [           main] pl.vistula.crud.Application              : Started Application in 3.513 seconds (process running for 3.877)
+2026-11-26T20:15:33.680+01:00  INFO 65 --- [first-java-crud-rest] [0.1-8088-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-11-26T20:15:33.681+01:00  INFO 65 --- [first-java-crud-rest] [0.1-8088-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-11-26T20:15:33.682+01:00  INFO 65 --- [first-java-crud-rest] [0.1-8088-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-11-26T20:15:33.939+01:00  INFO 65 --- [first-java-crud-rest] [ionShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2026-11-26T20:15:33.945+01:00  INFO 65 --- [first-java-crud-rest] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2026-11-26T20:15:33.949+01:00  INFO 65 --- [first-java-crud-rest] [ionShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-11-26T20:15:33.952+01:00  INFO 65 --- [first-java-crud-rest] [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-11-26T20:15:33.956+01:00  INFO 65 --- [first-java-crud-rest] [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.

@@ -1,0 +1,120 @@
+{
+  "checkedAt": "2026-11-26",
+  "checks": [
+    {
+      "method": "GET",
+      "path": "/api/info",
+      "status": 200,
+      "body": {
+        "version": "1.0.0",
+        "applicationName": "First Java CRUD REST",
+        "studentId": "72546"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/",
+      "status": 200,
+      "body": "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>Vistula \u00b7 Custome"
+    },
+    {
+      "method": "GET",
+      "path": "/api/customers",
+      "status": 200,
+      "body": []
+    },
+    {
+      "method": "POST",
+      "path": "/api/customers",
+      "status": 201,
+      "body": {
+        "id": 1,
+        "firstName": "John",
+        "lastName": "Smith",
+        "email": "john@example.com"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/customers/1",
+      "status": 200,
+      "body": {
+        "id": 1,
+        "firstName": "John",
+        "lastName": "Smith",
+        "email": "john@example.com"
+      }
+    },
+    {
+      "method": "PUT",
+      "path": "/api/customers/1",
+      "status": 200,
+      "body": {
+        "id": 1,
+        "firstName": "Jane",
+        "lastName": "Smith",
+        "email": "jane@example.com"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/customers?name=jAnE",
+      "status": 200,
+      "body": [
+        {
+          "id": 1,
+          "firstName": "Jane",
+          "lastName": "Smith",
+          "email": "jane@example.com"
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/customers/statistics",
+      "status": 200,
+      "body": {
+        "contributorStudentId": "72546",
+        "totalCustomers": 1
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/customers/1",
+      "status": 200,
+      "body": {
+        "id": 1,
+        "firstName": "Jane",
+        "lastName": "Smith",
+        "email": "jane@example.com"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/customers",
+      "status": 400,
+      "body": {
+        "message": "email: must be a well-formed email address",
+        "status": 400,
+        "timestamp": "2026-11-26T19:15:33.892857451Z"
+      }
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/customers/1",
+      "status": 204,
+      "body": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/customers/1",
+      "status": 404,
+      "body": {
+        "message": "Customer not found",
+        "status": 404,
+        "timestamp": "2026-11-26T19:15:33.933469162Z"
+      }
+    }
+  ],
+  "restartPersistence": "passed"
+}
